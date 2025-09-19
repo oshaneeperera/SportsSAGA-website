@@ -1,0 +1,184 @@
+/* Color Picker CSS */
+.color-picker {
+  position: absolute;
+  top: 70px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.color-list {
+  list-style: none;
+}
+
+.color-list .colors {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  border: 2px solid black;
+}
+
+.colors:hover {
+  transform: scale(1.5);
+}
+
+#darkgray {
+  background: darkgray;
+}
+
+#darkblue {
+  background: darkblue;
+}
+
+#darkmagenta {
+  background: darkmagenta;
+}
+
+/* Size Picker CSS */
+.size-picker {
+  position: absolute;
+  top: 70px;
+  right: 50px;
+  display: inline-block;
+}
+
+.size-list {
+  list-style-type: none;
+}
+
+.size-list .size {
+  display: inline;
+  padding: 5px;
+  cursor: pointer;
+}
+
+#medium {
+  font-size: 20px;
+}
+
+#large {
+  font-size: 25px;
+}
+
+#x-large {
+  font-size: 30px;
+}
+
+/* Image Gallery CSS */
+
+/* This makes 4 equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 25%;
+  padding: 10px;
+}
+
+.column img {
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.column img:hover {
+  opacity: 1;
+}
+
+.row {
+  margin-top: 80px;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+* {
+  /* This makes all columns stay in one line */
+  box-sizing: border-box;
+}
+
+/* The container that holds the enlarged image*/
+.imageContainer {
+  position: relative;
+  display: none;
+  margin-top: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-bottom: 50px;
+}
+
+/* Image text*/
+#imageText {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  padding: 10px;
+  color: rgb(12, 12, 12);
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #fff;
+  background-color: gray;
+  opacity: 80%;
+}
+
+/* Close button inside the container*/
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: white;
+  font-size: 35px;
+  cursor: pointer;
+}
+
+.gallary-heading {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Styles for the "Page Editor" button */
+.btn1 {
+  width: 100px;
+  background-color: rgb(6, 6, 27);
+  border: none;
+  color: white;
+  padding: 5px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn1 span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.btn1:hover span {
+  padding-right: 50;
+}
+
+.btn1:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+.btn1container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 60px;
+  /*give space between page editor and imges*/
+  margin-bottom: 50px;
+}

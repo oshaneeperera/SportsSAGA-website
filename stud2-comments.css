@@ -1,0 +1,100 @@
+@font-face {
+    font-family: "Amatic";
+    src: url(fonts/Amatic-Bold.ttf);
+}
+
+body{
+    background: #4b6cb7;
+    background: linear-gradient(to right, #182848, #4b6cb7);
+
+}
+
+.comments-div{
+    margin-top: 75px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.heading-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    font-family: "Amatic";
+    font-size: 50px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.commentsForm{
+    font-size: 20px;
+}
+
+.container{
+    width: 80%;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 20px 16px 20px 0 rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+input {
+    background-color: #f0f0f0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+textarea {
+    background-color: #f0f0f0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+button {
+    background-color: #007bff;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+select {
+    background-color: #f0f0f0;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  margin-right: 5px;
+}
+
+input[type="text"], input[type="range"]{
+    width: 80%;
+}
+
+input[type="text"]{
+    padding: 10px;
+}
+
+input[type=text]:focus,textarea:focus {
+    box-shadow: 20px 16px 20px 0 rgba(123, 146, 231, 0.2);
+}
+
+.error {
+    color: red;
+    margin: 5px 3px;
+    font-size: 18px;
+}
+

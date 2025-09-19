@@ -1,0 +1,51 @@
+body{
+    background: #000046;
+    background: linear-gradient(to right, #1CB5E0, #000046);
+}
+
+.video{
+    padding-top: 74px;
+}
+h1{
+    margin-left: 60px;
+    margin-top: 100px;
+    font-size: 40px;
+}
+
+h2{
+    margin-left: 60px;
+    font-style: italic;
+}
+
+.details{
+    font-size: 25px;
+    margin-left: 60px;
+    letter-spacing: 0.03em;
+    justify-content: center;
+}
+
+.img1{
+    height: 300px;
+}
+
+.col1, .col2{
+    display: flex;
+}
+
+.col1{
+    float: left;
+    width: 70%;
+}
+
+.col2{
+    width: 30%;
+}
+
+.tagDiv{
+    display: flex;
+}
+
+.tagDiv span{
+    font-size: 20px;
+    margin-left: 60px;
+}

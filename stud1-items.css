@@ -1,0 +1,137 @@
+.item-tabs {
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    display: flex;
+    margin: 0;
+    text-align: center;
+}
+  
+.item-tabs span {
+    background: rgb(74, 83, 103);
+    padding: 10px;
+    border: 1px solid rgb(255, 255, 255);
+}
+  
+.item-tabs span:hover {
+    background: rgb(133, 136, 158);
+    cursor: pointer;
+    color: black;
+}
+
+.item-collection{
+    padding-top: 70px;
+    padding-left: 15px;
+    color: black;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight : bolder;
+}
+
+img.item-images{
+    height: 465px;
+    width: 350px;
+}
+
+.product-items{
+    display: inline;
+}
+
+#cart-btn{
+    color: rgb(255, 255, 255);
+    border: none;
+    font-weight: bold;
+    padding: 12px 35px;
+    margin: 40px 37px;
+    border-radius: 25px;
+    margin-bottom: 30px;
+    text-decoration:none;
+    background-color: #1f2824;
+    cursor: pointer;
+    float:none;
+    display: inline;
+    align-items: center;
+}
+
+.form-inputs input{
+    border-radius: 5px;
+    width: 700px;   
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 21px;
+}
+
+#number1{
+    width: 80px;
+    border-radius: 5px;
+}
+
+#number2{
+    width: 80px;
+    border-radius: 5px;
+}
+
+#number3{
+    width: 80px;
+    border-radius: 5px;
+}
+
+#number4{
+    width: 80px;
+    border-radius: 5px;
+}
+
+label{
+    font-size: 20px;
+}
+
+#submitbtn{
+    background-color:#4CAF50;
+}
+
+.place-order{
+    padding-left: 30%;
+    padding-right: 30%;
+}
+
+/* Styles for the "Page Editor" button */
+.btn1 {
+    width: 100px;
+    background-color:rgb(6, 6, 27);
+    border: none;
+    color: white;
+    padding: 5px 8px; 
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px; 
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .btn1 span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+  }
+  
+  
+  .btn1:hover span {
+    padding-right: 50;
+  }
+  
+  .btn1:hover span:after {
+    opacity: 1;
+    right: 0;
+  }
+  
+    
+  .btn1container{
+    display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+  }

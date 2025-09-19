@@ -1,0 +1,41 @@
+@font-face {
+    font-family: "Amatic";
+    src: url(fonts/Amatic-Bold.ttf);
+}
+
+body{
+    background: #4b6cb7;
+    background: linear-gradient(to right, #182848, #4b6cb7);
+}
+
+.comments-div{
+    margin-top: 75px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-bottom: 500px;
+}
+
+.heading-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    font-family: "Amatic";
+    font-size: 50px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.container{
+    width: 65%;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 20px 16px 20px 0 rgba(0, 0, 0, 0.2);
+    margin: 0 auto;
+}
+
+.container span{
+    font-size: 20px;
+}

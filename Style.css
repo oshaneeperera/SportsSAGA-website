@@ -1,0 +1,155 @@
+body{
+    background-color: #5c655b;
+
+}
+
+.nav-ul{
+    width: 100%;
+    background-color: rgb(126, 131, 66);
+    margin: 0;
+    padding: 0;
+    top: 0;
+    left: 0;
+    list-style-type: none;
+    position: fixed;
+    overflow: hidden;
+    display: inline;
+}
+
+li a{
+    float: left;
+}
+
+.tab{
+    display: block;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 20px;
+    color: #e9e2f4;
+    text-decoration: none;
+}
+
+.tab:hover{
+    background-color: rgb(23, 21, 21);
+}
+
+.s1{
+    width: 925px;
+    height: 700px;
+    object-fit: cover;
+    float: right;
+  
+}
+
+.colour_rich-text_text{
+    color: #ffffff;
+    padding: 30px ;
+    border-radius: 5px;
+    float: left;
+    font-size: 50px;
+    padding-left:40px;
+    padding-top: 60px;
+}
+
+
+
+#ShopButton{
+    color: rgb(8, 8, 8);
+    border: none;
+    font-weight: bold;
+    padding: 15px 30px;
+    margin: 40px 37px;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    text-decoration:none;
+    background-color: rgb(96, 106, 199);
+    cursor: pointer;
+    float:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.btn{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.sportswomanvid{
+    float: left;
+    height: 790px;
+    display: inline;
+}
+
+h2.shoptext{
+    color: #e9e2f4;
+    font-size: 30px;
+    font-weight: 500px;
+    border-radius: 5px;
+    padding-left: 750px;
+    padding-top: 40px;
+    font-size: 60px;
+
+}
+
+ #typing-text-container {
+      font-family: Arial, sans-serif;
+      font-size: 24px;
+      text-align: center;
+      padding: 10px;
+      border: 1px solid #ccc;
+      display: inline-block;
+      position: relative;
+}
+    
+#typing-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 25px;
+      background-color: #f3eaea;
+      position: absolute;
+      bottom: 5px;
+      left: 0;
+      animation: blink 0.7s infinite;
+}
+
+#typing-text{
+        padding-left: 10PX;
+        font-size: 30px;
+}
+    
+@keyframes blink {
+    0%, 100% {
+    opacity: 1;
+    }
+    50% {
+    opacity: 0;
+    }
+}
+
+#BuyButton{
+    color: rgb(8, 8, 8);
+    border: none;
+    font-weight: bold;
+    padding: 15px 30px;
+    margin: 40px 37px;
+    border-radius: 30px;
+    margin-bottom: 30px;
+    text-decoration:none;
+    background-color: rgb(162, 162, 170);
+    cursor: pointer;
+    float:none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.btn2{
+    padding-top: 450px;
+    padding-left: 150px;
+}

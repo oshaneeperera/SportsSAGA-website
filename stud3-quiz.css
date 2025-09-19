@@ -1,0 +1,149 @@
+
+body {
+  background-image: url("stud3-resources/background-quiz.png");
+  background-size: cover;
+  background-color:rgb(150, 146, 139);
+   font-family: Arial, sans-serif;
+   
+}
+
+h1 {
+  padding-top: 80px;
+  text-align: center;
+  color: rgb(1, 1, 14);
+}
+
+#quiz-container {
+  max-width: 600px;
+  margin:0 auto;
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  justify-content: space-around;
+  align-items: center;
+}
+
+h2 {
+  color:white;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li{
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #555;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover:not([disabled]) {
+  background-color:black;
+}
+
+button:disabled{
+  cursor:no-drop;
+  
+}
+
+#final {
+  width: 100;
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+  color: white;
+
+}
+
+#score {
+ 
+  text-align: center;
+  margin-top: 60px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+
+#time-taken{
+  color: #050505;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+button.next-button {
+  display: none;
+  margin-top: 20px;
+  background-color: #008080;
+}
+
+button.next-button:hover {
+  background-color: #004242;
+}
+
+#next-button{
+  display: none;
+
+}
+
+/* Page Editor button */
+.btn1 {
+  width: 100px;
+  background-color:rgb(6, 6, 27);
+  border: none;
+  color: white;
+  padding: 5px 8px; 
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px; 
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn1 span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+
+.btn1:hover span {
+  padding-right: 50;
+}
+
+.btn1:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+  
+.btn1container{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+}
+
+
+.footer{
+  position: fixed;
+  left: 0;
+  bottom: 0;
+}
+

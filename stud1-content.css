@@ -1,0 +1,70 @@
+h1{
+    margin-left: 60px;
+    padding-top: 25px;
+    font-size: 40px;
+}
+
+h2{
+    margin-left: 60px;
+    font-style: italic;
+}
+
+h5{
+    margin-left: 60px;
+}
+
+#intro{
+    margin-left: 60px;
+    letter-spacing: 0.03em;
+    justify-content: center;
+}
+
+#rules{
+    margin-left: 60px;
+    letter-spacing: 0.03em;
+    justify-content: center;
+}
+
+/* Styles for the "Page Editor" button */
+.btn1 {
+    width: 100px;
+    background-color:rgb(6, 6, 27);
+    border: none;
+    color: white;
+    padding: 5px 8px; 
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px; 
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+  
+.btn1 span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+  
+  
+.btn1:hover span {
+    padding-right: 50; 
+}
+  
+.btn1:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+  
+    
+.btn1container{
+    display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+}

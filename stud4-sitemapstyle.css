@@ -1,0 +1,122 @@
+body {
+    background-image: url("resources/background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+.element {
+    stroke: rgb(0, 0, 0);
+    stroke-width: 5;
+    fill: rgb(136, 123, 82);
+}
+
+/* absolute makes div go to the bottom*/
+.sitemapBody {
+    position: absolute;
+    top: 270px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60%;
+    background-color: rgb(9, 9, 39);
+}
+
+.element:link {
+    stroke: black;
+}
+
+.element:visited {
+    stroke: yellow;
+}
+
+.element:hover {
+    stroke: red;
+}
+
+.element:active {
+    stroke: green;
+}
+.top-element{
+    margin-top: 20px;
+}
+
+.text {
+    font-weight: bold;
+    font-size: 20px;
+    fill: black;
+
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    align-items: center;
+
+}
+
+.top-element,
+.bottom-element {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.top-element {
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    margin-bottom: 0;
+}
+
+.top-svg {
+    margin: 0;
+    align-items: center;
+}
+
+
+/* Styles for the "Page Editor" button */
+.btn1 {
+    width: 100px;
+    background-color: rgb(6, 6, 27);
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.btn1 span {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+
+.btn1:hover span {
+    padding-right: 50;
+}
+
+.btn1:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+
+
+.btn1container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 680px;
+    margin-bottom: 50px;
+}

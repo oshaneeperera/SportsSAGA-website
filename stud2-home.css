@@ -1,0 +1,95 @@
+@font-face {
+    font-family: "Amatic";
+    src: url(fonts/Amatic-Bold.ttf);
+}
+
+.parallax1 {
+    background-image: url("stud2-resources/j-schiemann-Z4Sxy1_3wdY-unsplash\ \(1\).jpg");
+    height: 92%; 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.detailBox1{
+    padding: 20px 20px 20px 20px;
+    height:360px;
+    background: linear-gradient(rgb(115, 115, 165), white, white, rgb(215, 194, 145));
+}
+
+.message1{
+    font-size: 30px;
+    font-weight: 500;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.parallax2 {
+    background-image: url("stud2-resources/jonathan-chng-HgoKvtKpyHA-unsplash.jpg");
+    height: 80%; 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.detailBox2{
+    padding: 20px 20px 20px 20px;
+    height:650px;
+    background: linear-gradient(rgb(215, 194, 145), white, white, rgb(115, 115, 165));
+}
+
+.parallax2 {
+    background-image: url("stud2-resources/jonathan-chng-HgoKvtKpyHA-unsplash.jpg");
+    height: 80%; 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.detailBox3{
+    padding: 20px 20px 20px 20px;
+    height:360px;
+    background: linear-gradient(rgb(115, 115, 165), white, white, rgb(192, 158, 78));
+}
+
+.pageContent{
+    text-align: center;
+}
+
+.contentBox{
+    display: inline-block;
+    /* width: 350px; */
+    height: 250px;
+    background-color: white;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.content-img{
+    height: 200px;
+}
+
+.contentBox a{
+    text-decoration: none;
+}
+
+.contentBox div{
+    margin-top: 4px;
+    font-size: 34px;
+    font-family: 'Amatic';
+    color: black;
+}
+
+.parallax3 {
+    background-image: url("stud2-resources/gettyimages-999473564.jpg");
+    height: 80%; 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+

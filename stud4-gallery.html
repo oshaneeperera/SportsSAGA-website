@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>imageGallary</title>
+  <script src="stud4-gallery.js"></script>
+  <link rel="stylesheet" href="stud4-gallery.css">
+  <link rel="stylesheet" href="basic-styles.css">
+</head>
+
+<body id="htmlbody">
+
+  <div id="navbar">
+    <ul class="nav-ul">
+      <img src="resources\output-onlinepngtools.png" class="navImg" style="text-align: left;">
+      <span class="nav-span1">Sports</span> <span class="nav-span2">SAGA</span>
+      <div class="navItems">
+        <li><a class="tab" href="index.html">Home</a></li>
+        <li><a class="tab" href="stud2-comments.html">Comments</a></li>
+        <li><a class="tab" href="stud1-buyProducts.htm">Shop</a></li>
+        <li><a class="tab" href="stud3-quiz.html">Quiz</a></li>
+        <li><a class="tab active" href="stud4-sitemap.html">Site Map</a></li>
+        <li><a class="tab" href="stud3-studentDetails.html">About Us</a></li>
+      </div>
+    </ul>
+      
+  </div>
+
+  <div class="color-picker">
+    <ul class="color-list">
+      <li class="colors" id="darkgray"></li>
+      <li class="colors" id="darkblue"></li>
+      <li class="colors" id="darkmagenta"></li>
+    </ul>
+  </div>
+
+  <div class="size-picker">
+    <ul class="size-list">
+      <li class="size" id="medium">A</li>
+      <li class="size" id="large">A</li>
+      <li class="size" id="x-large">A</li>
+    </ul>
+  </div>
+
+  <div class="gallary-heading">
+    <h1>Spectacular Sportraits</h1>
+  </div>
+  <div class="row">
+    <div class="column">
+      <img src="resources/f.jpeg"
+        alt="Football is a team sport played between two teams, where players use their feet to kick a ball and score goals in the opponent's net, aiming to win the match with the most goals. 
+          It is one of the most popular and widely followed sports globally, known for its high energy, competitive spirit, and unifying power among fans."
+        style="width:100%;height:220px; border-radius: 10px;" onclick="enlarger(this);">
+    </div>
+    <div class="column">
+      <img src="resources/b.jpeg" alt="Basketball is a fast-paced team sport played on a rectangular court, where players aim to score points by shooting a ball through the opponent's hoop. It requires a combination of athleticism, 
+          strategy, and teamwork, making it a beloved and widely played sport around the world."
+        style="width:100%;height:220px; border-radius: 10px;" onclick="enlarger(this);">
+    </div>
+    <div class="column">
+      <img src="resources/c.webp"
+        alt="Cricket is a bat-and-ball sport played between two teams on an oval-shaped field, where one team bats while the other bowls and fields. The objective is for the batting team to score runs 
+          by hitting the ball and running between two sets of wickets, while the bowling team aims to dismiss the batsmen and limit their scoring opportunities."
+        style="width:100%;height:220px; border-radius: 10px;" onclick="enlarger(this);">
+    </div>
+    <div class="column">
+      <img src="resources/v.jpeg"
+        alt="Volleyball is a team sport played on a rectangular court divided by a net, where two teams of six players each try to score points by sending a ball over the net and into the opponent's court, 
+          aiming to make it touch the ground or force the opponents to commit an error. It emphasizes communication, quick reflexes, and coordinated teamwork, making it an exciting and dynamic sport enjoyed by players of all ages and skill levels."
+        style="width:100%;height:220px; border-radius: 10px;" onclick="enlarger(this);">
+    </div>
+  </div>
+
+  <div class="imageContainer">
+    <span onclick="this.parentElement.style.display='none'" class="closeButton">&times;</span>
+    <img id="enlargedImage" src="image.jpg" alt="enlargedimg" style="width:100%; border-radius: 10px;">
+    <div id="imageText"></div>
+  </div>
+
+  <!-- editor button -->
+  <div class="btn1container">
+    <button class="btn1" onclick="location = 'stud4-editor.html'" style="vertical-align:middle"><span>Page Editor
+      </span></button>
+  </div>
+  <!-- footer -->
+  <div class="footer">
+    <div>
+      <li><img src="resources/facebook.png" class="social-img"></li>
+      <li><img src="resources/instagram.png" class="social-img"></li>
+      <li><img src="resources/twitter.png" class="social-img"></li>
+      <li><img src="resources/youtube.png" class="social-img"></li>
+    </div>
+    <span class="copyright">&copy; 2023 Sports SAGA. All rights reserved.</span>
+  </div>
+
+  <script>
+    function enlarger(image) {
+      document.getElementById("enlargedImage").src = image.src;;
+      document.getElementById("imageText").innerHTML = image.alt;
+      document.getElementById("enlargedImage").parentElement.style.display = "block";
+    }
+  </script>
+
+</body>
+
+</html>

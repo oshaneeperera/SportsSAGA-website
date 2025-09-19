@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments</title>
+
+    <link rel="icon" href="stud2-resources/output-onlinepngtools.png">
+    <link rel="stylesheet" href="stud2-basicStyle.css">
+    <link rel="stylesheet" href="stud2-comments.css">
+</head>
+<body>
+    <div>  
+        <ul class="nav-ul">
+            <li><img src="stud2-resources/output-onlinepngtools.png" class="navImg" style="text-align: left;" alt="Sports SAGA Logo"></li>
+            <li><span class="nav-span1">Sports</span> <span class="nav-span2">SAGA</span></li>
+            <div class="navItems"> 
+                <li><a class="tab" href="index.html">Home</a></li>
+                <li><a class="tab active" href="stud2-comments.html">Comments</a></li>
+                <li><a class="tab" href="stud1-buyProducts.htm">Shop</a></li>
+                <li><a class="tab" href="stud3-quiz.html">Quiz</a></li>
+                <li><a class="tab" href="stud4-sitemap.html">Site Map</a></li>
+                <li><a class="tab" href="stud3-studentDetails.html">About Us</a></li>
+                
+            </div>
+        </ul>
+    </div>
+    <div class="comments-div">
+        <div class="heading-div">
+            <h1 class="heading">C o m m e n t s</h1><h1 class="heading" style="margin-left: 20px;">F o r u m</h1>
+        </div>
+        <div class="container">
+            <div>
+            <form id="commentsForm" class="commentsForm">
+                <ol>
+                <li><label for="rate">How satisfied are you with our website today (Rate from 1 - 5):</label><br>
+                <input type="radio" id="rate" name="rate" value="Very poor">
+                <label for="rate">Very Poor</label><br>
+                <input type="radio" id="rate" name="rate" value="Poor">
+                <label for="rate">Poor</label><br>
+                <input type="radio" id="rate" name="rate" value="Mild">
+                <label for="rate">Mild</label><br>
+                <input type="radio" id="rate" name="rate" value="Good">
+                <label for="rate">Good</label><br>
+                <input type="radio" id="rate" name="rate" value="Excellent">
+                <label for="rate">Excellent</label></li><br><br>
+
+                <li><label for="comment">Please tell us the reason you gave us that rating: </label><br>
+                <textarea name="comment" id="comment" cols="100" rows="10"></textarea></li><br><br>
+
+                <li><label for="overallRate">On a scale from 0 to 10, how likely are you to recommend our website to a friend or colleague? (0 = Not at all likely, 10 = Extremely likely) </label> <br>
+                <input type="range" id="overallRate" name="overallRate" min="1" max="10"></li><br><br>
+
+                <li><label for="purpose">What was the primary purpose of your visit to our website today?</label><br>
+                <input type="text" id="purpose" name="purpose" size="40"></li><br><br>
+
+                <li><label for="navigation">Did you find it easy to navigate through the website and find what you were looking for?</label><br>
+                <input type="radio" id="navigation" name="navigation" value="yes">Yes<br>
+                <input type="radio" id="navigation" name="navigation" value="no">No<br></li><br>
+
+                <li><label for="challenges"> If not, what challenges did you face?</label> <br>
+                <textarea name="challenges" id="challenges" cols="100" rows="5"></textarea><br></li><br>
+
+                <li><label for="helpful">Did you find the content on our website informative and helpful?</label><br>
+                <input type="radio" id="helpful" name="helpful" value="yes">Yes<br>
+                <input type="radio" id="helpful" name="helpful" value="no">No<br></li><br>
+
+                <li><label for="task1">How did you wanted to complete this task today:</label><br>
+                <select name="task1" id="task1">
+                    <option value="select">--Please select--</option>
+                    <option value="phone">Phone</option>
+                    <option value="website">Website</option>
+                    <option value="webchat">Webchat</option>
+                    <option value="social">Social Media</option>
+                    <option value="email">Email</option>
+                </select></li><br><br>
+
+                <li><label for="task2">If you had to complete this task again, how would you prefer to do it:</label><br>
+                <select name="task2" id="task2">
+                    <option value="select">--Please select--</option>
+                    <option value="phone">Phone</option>
+                    <option value="website">Website</option>
+                    <option value="webchat">Webchat</option>
+                    <option value="social">Social Media</option>
+                    <option value="email">Email</option>
+                </select></li><br><br>
+
+                <li><label for="improvement">What specific changes or improvements would you suggest to enhance the user experience on our website?</label><br>
+                <textarea name="improvement" id="improvement" cols="100" rows="10"></textarea></li><br><br>
+
+                </ol>
+                <button type="submit">Submit</button>
+            </form> 
+            <div id="errorBox"></div>
+            </div>
+        </div>
+    </div>
+
+    <div style="padding-top: 50px;"></div>
+
+    <div class="btn1container"> 
+        <button class="btn1" onclick="location = 'stud2-pageEditor.html'" ><span>Page Editor</span></button>
+    </div>
+
+    <div class="footer">
+        <ul>
+            <li><img src="stud2-resources/facebook.png" class="social-img" alt="facebook"></li>
+            <li><img src="stud2-resources/instagram.png" class="social-img" alt="instagram"></li>
+            <li><img src="stud2-resources/twitter.png" class="social-img" alt="twitter"></li>
+            <li><img src="stud2-resources/youtube.png" class="social-img" alt="youtube"></li>
+        </ul>
+        <span class="copyright">&copy; 2023 Sports SAGA. All rights reserved.</span>
+    </div>
+
+    <script src="stud2-commentScript.js"></script>
+</body>
+</html>

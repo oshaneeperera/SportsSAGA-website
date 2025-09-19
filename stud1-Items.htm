@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="basicStyle.css">
+    <link rel="stylesheet" href="stud1-items.css"> 
+</head>
+<body >
+    <div>  
+        <ul class="nav-ul">
+            <img src="resources/output-onlinepngtools.png" class="navImg" style="text-align: left;">
+            <span class="nav-span1">Sports</span> <span class="nav-span2">SAGA</span>
+            <div class="navItems"> 
+                <li><a class="tab" href="index.html">Home</a></li>  
+                <li><a class="tab" href="stud2-comments.html">Comments</a></li>  
+                <li><a class="tab active" href="stud1-buyProducts.htm">Shop</a></li>  
+                <li><a class="tab" href="stud3-quiz.html">Quiz</a></li> 
+                <li><a class="tab" href="stud4-sitemap.html">Site Map</a></li>
+                <li><a class="tab" href="stud3-studentDetails.html">About Us</a></li> 
+            </div>
+        </ul>
+    </div>
+    <div>
+        <h2 class="item-collection">COLLECTION LIST</h2>
+    </div>
+<div class="item-tabs">
+    <span>
+        <img class="item-images" src="resources\Carnage-crew neck tee-black.webp" alt="Carnage-crew neck tee-black">
+         Crew Neck T<br>
+        LKR 2,899.00
+            <form>
+                Quantity : <input type="number" id="number1" placeholder="0">
+            </form>
+            <button id="cart-btn" onclick="location = 'stud1-items.htm'">ADD TO CART</button>
+    </span>
+    <span>
+        <img class="item-images" src="resources\Carnage-sports bra mocha.webp" alt="carnage-sports outfit-mocha">
+        Sports Kit-Mocha<br>
+        LKR 2,799.00
+            <form>
+                Quantity : <input type="number" id="number2" placeholder="0">
+            </form>
+            <button id="cart-btn" onclick="location = 'stud1-items.htm'">ADD TO CART</button>
+    </span>
+    <span>
+        <img class="item-images" src="resources\Carnage bottle-black.webp" alt="Bottle-Black">
+        Bottle-Black<br>
+        LKR 3,250.00
+                <form>
+                    Quantity : <input type="number" id="number3" placeholder="0">
+                </form>
+                <button id="cart-btn" onclick="location = 'stud1-items.htm'">ADD TO CART</button>
+    </span>
+    <span>
+        <img class="item-images" src="resources\carnage cap.webp" alt="Red cap">
+        Cap-Red<br>
+        LKR 2,950.00
+                <form>
+                    Quantity : <input type="number" id="number4" placeholder="0">
+                </form>
+                <button id="cart-btn" onclick="location = 'stud1-items.htm'">ADD TO CART</button>
+    </span>
+</div>
+<script src="stud1-items.js"></script>
+<br>
+<br>
+    <form class="place-order">
+        <fieldset>
+            <div class="person-data">
+                <legend><h1>PERSONAL DETAILS</h1></legend>
+                <hr><br>
+                <div class="form-inputs">
+                    <input type="text" name="fname" id="fname" placeholder="First Name"><br><br>
+                    <input type="text" name="lname" id="lname" placeholder="Last Name"><br><br>
+                    <input type="email" name="email" id="email" placeholder="E-mail" > <br><br>
+                    <input type="tel" name="tel" id="tel" placeholder="0123456789" > <br><br>
+                    <input type="text" name="address" id="address" placeholder="Delivery Address" > <br><br>
+                <legend><h1>PAYMENT DETAILS</h1></legend>    
+                <hr><br>
+                    <input type="text" name="cardname" id="cardname" placeholder="Name on Card" ><br><br> 
+                    <input type="text" name="cardnum" id="cardnum" placeholder="1111-2222-3333-4444"><br><br>
+                    <input type="datetime" name="exyr" id="exyr" placeholder="Expiry Date"><br><br><br>
+                    <input type="submit" id="submitbtn" name="submit" value="Submit"><br>
+                </div> 
+            </div>
+    </fieldset>
+    </form>
+    <div class="btn1container"> 
+        <button class="btn1" onclick="location = 'stud1-pageEditor.htm'"
+            style="vertical-align:middle"><span>Page Editor </span></button>
+    </div>
+    <div class="footer">
+    <ul>
+        <li><img src="resources/facebook.png" class="social-img" alt="facebook"></li>
+        <li><img src="resources/instagram.png" class="social-img" alt="instagram"></li>
+        <li><img src="resources/twitter.png" class="social-img" alt="twitter"></li>
+        <li><img src="resources/youtube.png" class="social-img" alt="youtube"></li>
+    </ul>
+    <span class="copyright">&copy; 2023 Sports SAGA. All rights reserved.</span>
+    </div>
+</body>
+</html>

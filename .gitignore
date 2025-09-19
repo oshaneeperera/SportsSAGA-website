@@ -1,0 +1,13 @@
+.DS_Store
+
+node_modules/
+dist/
+build/
+.next/
+out/
+.cache/
+.env
+*.log
+
+.vscode/
+.idea/
